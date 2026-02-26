@@ -1,14 +1,29 @@
 ***
 <img src="https://raw.githubusercontent.com/BEPb/BEPb/5c63fa170d1cbbb0b1974f05a3dbe6aca3f5b7f3/assets/Bottom_up.svg" width="100%" />
-<h1 align="center">Hi 👋, I'm AliF</h1>
-<h3 align="center">A passionate Backend developer(Django) from Bangladesh</h3>
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=abu-rayhan-alif&label=Profile%20views&color=0e75b6&style=flat" alt="abu-rayhan-alif" /> </p>
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=abu-rayhan-alif&theme=dark_dimmed" alt="abu-rayhan-alif" /></a> </p>
+# Hi 👋, I'm AliF
 
-- 🔭 I’m currently working on **Django and Django Rest Framework**
-- 🌱 I’m currently learning **React JS**
-- 💬 Ask me about **Python,Django and Django Rest Framework,Cyber Security ,Data Structure and Algorithms with Python**
+Backend Engineer | Django | Python | Scalable Systems | 
+
+## Professional Summary
+Backend engineer specializing in scalable web applications and REST APIs.
+I focus on writing clean, maintainable code and designing systems that grow with real-world demands.
+
+I enjoy:
+- Django & REST API development
+- Database design and optimization
+- System architecture
+- Continuous learning and problem solving
+
+## Technical Skills
+- Python
+- Django & Django REST Framework
+- REST APIs
+-FastApi
+- PostgreSQL | MySQL
+- System Design (learning & application)
+- Git & GitHub
+- Data Structures & Algorithms
 
 
 <div> <a href="https://twitter.com/aburayhanalif" target="_blank"><img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" target="_blank"></a>
@@ -18,7 +33,7 @@
 <p align="left">
 <a href="https://twitter.com/aburayhanalif" target="blank"><img align="center" src="https://raw.githubusercontent.com/teamedwardforever/Readme-Generator/71f25dd8b98329b168142a6b782a107b75eab178/svg/Social/twitter.svg" alt="aburayhanalif" height="30" width="40" /></a><a href="https://linkedin.com/in/aburayhanalif" target="blank"><img align="center" src="https://raw.githubusercontent.com/teamedwardforever/Readme-Generator/71f25dd8b98329b168142a6b782a107b75eab178/svg/Social/linked-in-alt.svg" alt="aburayhanalif" height="30" width="40" /></a><a href="https://www.hackerrank.com/aburayhanalif" target="blank"><img align="center" src="https://raw.githubusercontent.com/teamedwardforever/Readme-Generator/71f25dd8b98329b168142a6b782a107b75eab178/svg/Social/hackerrank.svg" alt="aburayhanalif" height="30" width="40" /></a><a href="https://www.youtube.com/c/@aburayhanalif" target="blank"><img align="center" src="https://raw.githubusercontent.com/teamedwardforever/Readme-Generator/71f25dd8b98329b168142a6b782a107b75eab178/svg/Social/youtube.svg" alt="@aburayhanalif" height="30" width="40" /></a><a href="https://www.leetcode.com/aburayhanalif" target="blank"><img align="center" src="https://raw.githubusercontent.com/teamedwardforever/Readme-Generator/71f25dd8b98329b168142a6b782a107b75eab178/svg/Social/leet-code.svg" alt="aburayhanalif" height="30" width="40" /></a><a href="https://codeforces.com/profile/aburayhanalif" target="blank"><img align="center" src="https://raw.githubusercontent.com/teamedwardforever/Readme-Generator/71f25dd8b98329b168142a6b782a107b75eab178/svg/Social/codeforces.svg" alt="aburayhanalif" height="30" width="40" /></a><a href="https://auth.geeksforgeeks.org/user/aburayhanalif" target="blank"><img align="center" src="https://raw.githubusercontent.com/teamedwardforever/Readme-Generator/71f25dd8b98329b168142a6b782a107b75eab178/svg/Social/geeks-for-geeks.svg" alt="aburayhanalif" height="30" width="40" /></a><a href="https://www.topcoder.com/members/aburayhanalif" target="blank"><img align="center" src="https://raw.githubusercontent.com/teamedwardforever/Readme-Generator/71f25dd8b98329b168142a6b782a107b75eab178/svg/Social/topcoder.svg" alt="aburayhanalif" height="30" width="40" /></a><a href="https://www.codechef.com/users/aburayhanalif" target="blank"><img align="center" src="https://raw.githubusercontent.com/teamedwardforever/Readme-Generator/71f25dd8b98329b168142a6b782a107b75eab178/svg/Social/codechef.svg" alt="aburayhanalif" height="30" width="40" /></a></p>
 
-<h3 align="left">Languages and Tools:</h3>
+<!-- <h3 align="left">Languages and Tools:</h3>
 <p align="left">
 <img src="https://raw.githubusercontent.com/teamedwardforever/Readme-Generator/71f25dd8b98329b168142a6b782a107b75eab178/svg/Skills/Languages/javascript-original.svg" alt="Javascript" width="40" height="40"/>
 <img src="https://raw.githubusercontent.com/teamedwardforever/Readme-Generator/71f25dd8b98329b168142a6b782a107b75eab178/svg/Skills/Languages/python-original.svg" alt="Python" width="40" height="40"/>
@@ -28,7 +43,7 @@
 <img src="https://raw.githubusercontent.com/teamedwardforever/Readme-Generator/71f25dd8b98329b168142a6b782a107b75eab178/svg/Skills/Frontend/html5-original-wordmark.svg" alt="HTML" width="40" height="40"/>
 <img src="https://raw.githubusercontent.com/teamedwardforever/Readme-Generator/71f25dd8b98329b168142a6b782a107b75eab178/svg/Skills/Database/mysql-original-wordmark.svg" alt="Mysql" width="40" height="40"/>
 <img src="https://raw.githubusercontent.com/teamedwardforever/Readme-Generator/71f25dd8b98329b168142a6b782a107b75eab178/svg/Skills/Framework/django.svg" alt="Django" width="40" height="40"/>
-</p>
+</p> -->
 
 <h3 align="left">Support:</h3>
 <p><a href="https://www.buymeacoffee.com/aburayhanalif"> <img align="left" src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="50" width="210" alt="aburayhanalif" /></a></p><br><br>
