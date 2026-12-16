@@ -1,109 +1,111 @@
 ***
 <img src="https://raw.githubusercontent.com/BEPb/BEPb/5c63fa170d1cbbb0b1974f05a3dbe6aca3f5b7f3/assets/Bottom_up.svg" width="100%" />
 
-# Hey, I'm Abu Rayhan Alif 👋
+# Hi, I'm Abu Rayhan Alif 👋
 
-### Backend Engineer | Python | Django | FastAPI | SaaS Architecture
+### Professional Backend Engineer | Python | Django | FastAPI
 
-I build scalable backend systems, production-ready APIs, and developer-focused tools. My primary focus is Python-based backend engineering, clean architecture, database optimization, and building reliable software that solves real-world problems.
+I am a Python Backend Engineer focused on designing and developing scalable, secure, and maintainable backend applications.
 
-I enjoy turning complex engineering challenges into maintainable, efficient, and scalable solutions.
+I specialize in building RESTful APIs, developing SaaS platforms, designing database-driven applications, and improving backend reliability and performance.
 
----
+I enjoy solving real-world engineering problems, writing clean and maintainable code, and building software that delivers long-term value.
 
-## 🚀 About Me
+## 👨‍💻 Professional Summary
 
-- 💻 Backend Engineer focused on Python and Django.
-- ⚙️ Building scalable REST APIs and SaaS applications.
-- 🔐 Interested in application security, performance, and system architecture.
-- 🛠️ **Django Security Hunter**, a security and performance inspection tool for Django and DRF.
-- 🧠 Exploring AI-powered developer tools and technical interview preparation.
-- 🌱 Continuously learning System Design, software architecture, and AI engineering.
+- Backend development with Python, Django, Django REST Framework, and FastAPI.
+- Designing and developing scalable REST APIs.
+- Building maintainable backend architectures.
+- Database design, query optimization, and PostgreSQL.
+- Authentication, authorization, and application security.
+- Developing SaaS applications and reusable backend solutions.
+- Interested in system design, performance optimization, and distributed systems.
 
+## 🛠️ Technical Skills
 
----
-
-## 🧩 Featured Projects
-
-### 1. Django Security Hunter
-A security and performance inspector for Django and Django REST Framework.
-
-- Static code and configuration analysis
-- Django security checks
-- DRF configuration inspection
-- N+1 query and performance hints
-- SARIF reports for GitHub Code Scanning
-- GitHub Actions integration
-
-**GitHub:** https://github.com/abu-rayhan-alif/djangoSecurityHunter  
-**PyPI:** https://pypi.org/project/django-security-hunter/
-
-### 2. Django SaaS Kit
-A production-oriented Django SaaS boilerplate featuring:
-
-- Clean Architecture and Service Layer
-- Multi-tenancy
-- Role-Based Access Control (RBAC)
-- JWT Authentication
-- Celery and Redis
-- Structured logging and observability
-
-**GitHub:** https://github.com/abu-rayhan-alif/django-saas-kit
-
-### 3. InterviewLint
-A thinking-first technical interview preparation platform.
-
-- Technical reasoning practice
-- System design discussions
-- Resume and GitHub project defense
-- AI-assisted feedback
-- Engineering trade-off explanations
-
-**Website:** https://interviewlint.com/
-
-### 4. LogicLock
-A developer tool for analyzing business rules and identifying logic drift between business requirements and Python code.
-
----
-
-## 🛠️ Tech Stack
-
-**Languages**
+**Programming Languages**
 - Python
 - SQL
 
-**Backend Development**
+**Backend Frameworks**
 - Django
 - Django REST Framework
 - FastAPI
-- REST API Design
 
-**Databases**
+**Databases & Storage**
 - PostgreSQL
 - MySQL
 - Redis
 
-**Architecture & Engineering**
+**Backend Engineering**
+- RESTful API Development
 - Clean Architecture
 - Service Layer Pattern
-- Multi-tenant Architecture
-- System Design
+- Authentication & Authorization
 - Database Optimization
-- Application Security
+- Multi-Tenant Architecture
+- System Design
 
-**Tools & Infrastructure**
+**Tools & Technologies**
 - Git & GitHub
 - Docker
-- GitHub Actions
 - Celery
+- GitHub Actions
 - MinIO
 
-**Currently Exploring**
-- Generative AI
-- Retrieval-Augmented Generation (RAG)
-- LangChain
-- AI Engineering
+## 🚀 Featured Projects
 
+### Django Security Hunter
+A security and performance inspection tool for Django and Django REST Framework applications.
+
+- Static code and configuration analysis
+- Security checks
+- N+1 query detection
+- SARIF reporting
+- GitHub Actions integration
+
+[GitHub Repository](https://github.com/abu-rayhan-alif/djangoSecurityHunter) · [PyPI Package](https://pypi.org/project/django-security-hunter/)
+
+### Django SaaS Kit
+A production-oriented Django SaaS boilerplate featuring clean architecture, tenant-aware RBAC, JWT authentication, Celery, and observability.
+
+[GitHub Repository](https://github.com/abu-rayhan-alif/django-saas-kit)
+
+### LogicLock
+A Python developer tool for identifying business rule inconsistencies and logic drift, with visual flow generation.
+
+### InterviewLint
+A technical interview preparation platform focused on engineering reasoning, problem-solving, system design, and AI-assisted feedback.
+
+[Visit InterviewLint](https://interviewlint.com/)
+
+## 📈 Current Learning & Interests
+
+- Advanced System Design
+- Scalable Backend Architecture
+- API Security & Performance
+- Distributed Systems
+- AI Integration with Python Applications
+- Retrieval-Augmented Generation (RAG)
+
+## 🌐 Connect With Me
+
+- **GitHub:** https://github.com/abu-rayhan-alif
+- **LinkedIn:** https://www.linkedin.com/in/aburayhanalif
+- **Portfolio:** https://abu-rayhan-alif.github.io
+- **Twitter/X:** https://twitter.com/aburayhanalif
+- **HackerRank:** https://www.hackerrank.com/aburayhanalif
+- **LeetCode:** https://leetcode.com/aburayhanalif
+
+---
+
+### Open to Opportunities
+
+I am interested in backend engineering opportunities, remote positions, freelance projects, and collaborations with international teams.
+
+If you're building something interesting with Python and Django, let's connect!
+
+**Building reliable backends. Writing maintainable code. Solving real-world problems.**
 ---
 
 ## 📊 GitHub Activity
