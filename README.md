@@ -108,27 +108,6 @@ If you're building something interesting with Python and Django, let's connect!
 **Building reliable backends. Writing maintainable code. Solving real-world problems.**
 ---
 
-## 📊 GitHub Activity
-
-[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=abu-rayhan-alif&show_icons=true&theme=tokyonight&hide_border=true)](https://github.com/abu-rayhan-alif)
-
-[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=abu-rayhan-alif&layout=compact&theme=tokyonight&hide_border=true)](https://github.com/abu-rayhan-alif)
-
-[![GitHub Streak](https://streak-stats.demolab.com?user=abu-rayhan-alif&theme=tokyonight&hide_border=true)](https://github.com/abu-rayhan-alif)
-
----
-
-## 🤝 Let's Connect
-
-I'm open to interesting backend engineering projects, open-source collaborations, and opportunities to build meaningful software.
-
-- **GitHub:** https://github.com/abu-rayhan-alif
-- **LinkedIn:** https://www.linkedin.com/in/aburayhanalif
-- **Portfolio:** https://abu-rayhan-alif.github.io
-- **Twitter/X:** https://twitter.com/aburayhanalif
-- **Medium:** https://aburayhanalif.medium.com
-
----
 
 ⭐ If you find my projects useful, consider giving them a star!
 
