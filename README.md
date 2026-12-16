@@ -1,180 +1,168 @@
-# Abu Rayhan Alif
+# 👋 Hey, I'm Abu Rayhan Alif
 
-### Python Backend Engineer | AI & LLM Application Developer
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=25&duration=3000&pause=900&color=22D3EE&center=true&vCenter=true&width=800&height=80&lines=Python+Backend+Engineer;AI+%26+LLM+Application+Developer;Building+Scalable+SaaS+Applications;Engineering+Intelligent+Systems)
 
 <p align="center">
-  <b>Building Scalable Systems · Creating Intelligent Applications · Solving Real Problems</b>
+  <b>⚡ Backend Engineering × Artificial Intelligence ⚡</b>
 </p>
 
 <p align="center">
-  <a href="https://github.com/abu-rayhan-alif">GitHub</a>
-  &nbsp;•&nbsp;
-  <a href="https://www.linkedin.com/in/aburayhanalif">LinkedIn</a>
-  &nbsp;•&nbsp;
-  <a href="https://twitter.com/aburayhanalif">Twitter</a>
+  <a href="https://github.com/abu-rayhan-alif"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+  <a href="https://www.linkedin.com/in/aburayhanalif"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://twitter.com/aburayhanalif"><img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter"/></a>
 </p>
 
 ---
 
-## 01 — ABOUT ME
+## 🌌 About Me
 
-I am a Python Backend Engineer focused on building scalable, secure, and maintainable software applications.
+I'm a Python Backend Engineer passionate about building scalable backend systems and intelligent AI-powered applications.
 
-I combine backend engineering with modern AI technologies to develop intelligent applications, LLM-powered products, and SaaS platforms.
+I combine strong backend engineering principles with modern LLM technologies to create practical, reliable, and maintainable software.
 
-**What I work on:**
-
-- Backend engineering with Python, Django, DRF, and FastAPI.
-- Designing RESTful APIs and scalable backend systems.
-- Integrating LLMs into real-world applications.
-- Developing AI agents and RAG-based applications.
-- Database architecture and optimization.
-- Building maintainable software using clean architecture.
-
-
+- 💻 Python Backend Development
+- 🤖 AI & LLM Application Development
+- 🧠 AI Agents and RAG Systems
+- ⚙️ REST API & SaaS Architecture
+- 🔐 Application Security & Performance
+- 🌍 Interested in international remote opportunities
+- 📍 Bangladesh 🇧🇩
 
 ---
 
-## 02 — TECHNICAL EXPERTISE
+## 🧰 My Tech Universe
 
-### Backend Engineering
+### 💻 Backend Engineering
 
-`Python` `Django` `Django REST Framework` `FastAPI`
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
+![DRF](https://img.shields.io/badge/DRF-A30000?style=for-the-badge&logo=django&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 
-- REST API Development
-- Authentication & Authorization
-- Clean Architecture
-- Service Layer Pattern
-- Database Design
-- API Security
-- System Design
+### 🤖 AI & LLM Engineering
 
-### AI & LLM Engineering
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge&logo=google&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge)
+![LangGraph](https://img.shields.io/badge/LangGraph-2563EB?style=for-the-badge)
 
-`LLM APIs` `Prompt Engineering` `AI Agents` `RAG`
+**Areas of Focus**
 
-- OpenAI / Gemini / Claude API Integration
-- LangChain & LangGraph
-- Retrieval-Augmented Generation
-- Embeddings & Vector Search
+- LLM API Integration
+- Prompt Engineering
+- AI Agent Development
 - Function Calling & Tool Integration
+- Retrieval-Augmented Generation (RAG)
+- Embeddings & Vector Search
 - AI-powered SaaS Applications
 
-### Database & Infrastructure
+### 🗄️ Database & Infrastructure
 
-`PostgreSQL` `MySQL` `Redis` `Docker` `Celery`
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
+- Clean Architecture
+- System Design
 - Database Optimization
-- Background Processing
-- Git & GitHub
+- Celery & Background Processing
 - GitHub Actions
 - Multi-Tenant Architecture
 
 ---
 
-## 03 — FEATURED PROJECTS
+## 🚀 Featured Projects
 
-### 01. Django Security Hunter
+### 🔐 Django Security Hunter
 
-**Django & DRF Security and Performance Inspection Tool**
+**Security & Performance Inspection for Django Applications**
 
 A developer-focused tool for inspecting Django and Django REST Framework applications.
 
-- Security configuration inspection
-- Static code analysis
+- Security configuration analysis
+- Static code inspection
 - Performance checks
 - N+1 query detection
 - SARIF reporting
 - GitHub Actions integration
 
-**Links:** [GitHub Repository](https://github.com/abu-rayhan-alif/djangoSecurityHunter) · [PyPI](https://pypi.org/project/django-security-hunter/)
+[![Explore Project](https://img.shields.io/badge/Explore_Project-2563EB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/abu-rayhan-alif/djangoSecurityHunter)
 
-### 02. Django SaaS Kit
+[![PyPI](https://img.shields.io/badge/PyPI_Package-3775A9?style=for-the-badge&logo=pypi&logoColor=white)](https://pypi.org/project/django-security-hunter/)
+
+### 🏗️ Django SaaS Kit
 
 **Reusable Backend Foundation for SaaS Applications**
 
-A Django-based SaaS foundation focused on reusable architecture and backend infrastructure.
-
 - Clean Architecture
-- Multi-tenancy
+- Multi-Tenancy
 - Role-Based Access Control
 - JWT Authentication
 - Celery & Redis
-- Logging and observability
+- Logging and Observability
 
-**Link:** [GitHub Repository](https://github.com/abu-rayhan-alif/django-saas-kit)
+[![Explore Project](https://img.shields.io/badge/Explore_Project-7C3AED?style=for-the-badge&logo=github&logoColor=white)](https://github.com/abu-rayhan-alif/django-saas-kit)
 
-### 03. InterviewLint
+### 🤖 InterviewLint
 
 **AI-Powered Technical Interview Preparation**
 
-A platform focused on technical reasoning, engineering problem-solving, and interview preparation.
+A platform focused on engineering reasoning, technical problem-solving, and interview preparation.
 
-**Link:** [Visit InterviewLint](https://interviewlint.com/)
+[![Visit Website](https://img.shields.io/badge/Visit_InterviewLint-0891B2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://interviewlint.com/)
 
 ---
 
-## 04 — AI ENGINEERING
+## 🧠 What I'm Building
 
-I am interested in building practical AI applications that combine intelligent workflows with reliable backend infrastructure.
-
-My focus areas:
-
-| Area | Focus |
+| Domain | Focus |
 |---|---|
-| LLM Applications | API integration and prompt engineering |
-| AI Agents | Tool calling and agent workflows |
-| RAG | Context-aware knowledge retrieval |
-| Vector Search | Embeddings and semantic search |
-| AI SaaS | Intelligent product development |
-| Backend | Reliable AI application infrastructure |
+| ⚙️ Backend | Scalable APIs & Services |
+| 🤖 AI Applications | LLM-powered Products |
+| 🧩 AI Agents | Intelligent Workflows |
+| 🔎 RAG | Knowledge Retrieval |
+| 🏗️ SaaS | Multi-Tenant Architecture |
+| 🔐 Security | Reliable Backend Systems |
 
 ---
 
-## 05 — ENGINEERING PRINCIPLES
+## 📊 GitHub Analytics
 
-- Write clean, readable, maintainable code.
-- Design systems for reliability and scalability.
-- Prefer simple and effective architecture.
-- Build software around real-world problems.
-- Continuously improve through learning and experimentation.
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=abu-rayhan-alif&show_icons=true&hide_border=true&theme=tokyonight&title_color=22D3EE&icon_color=A78BFA)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=abu-rayhan-alif&layout=compact&hide_border=true&theme=tokyonight&title_color=22D3EE)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=abu-rayhan-alif&theme=tokyonight&hide_border=true&ring=22D3EE&fire=A78BFA&currStreakLabel=22D3EE)
 
 ---
 
-## 06 — GITHUB ACTIVITY
+## 🤝 Let's Connect
 
 <p align="center">
-  <a href="https://github.com/abu-rayhan-alif">
-    <img src="https://github-readme-stats.vercel.app/api?username=abu-rayhan-alif&show_icons=true&hide_border=true&theme=transparent&title_color=0891B2&icon_color=0891B2" width="49%" alt="GitHub statistics">
-  </a>
-  <a href="https://github.com/abu-rayhan-alif">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=abu-rayhan-alif&layout=compact&hide_border=true&theme=transparent&title_color=0891B2" width="49%" alt="Top languages">
-  </a>
+  <a href="https://github.com/abu-rayhan-alif"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github" alt="GitHub"/></a>
+  <a href="https://www.linkedin.com/in/aburayhanalif"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"/></a>
+  <a href="https://twitter.com/aburayhanalif"><img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter" alt="Twitter"/></a>
+  <a href="https://www.hackerrank.com/aburayhanalif"><img src="https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank"/></a>
 </p>
 
----
+### 💼 Open to Opportunities
 
-## 07 — LET'S CONNECT
-
-I am interested in collaborating on meaningful software projects and working with international engineering teams.
-
-- **GitHub:** [abu-rayhan-alif](https://github.com/abu-rayhan-alif)
-- **LinkedIn:** [Connect with me](https://www.linkedin.com/in/aburayhanalif)
-- **Twitter/X:** [@aburayhanalif](https://twitter.com/aburayhanalif)
-- **HackerRank:** [Profile](https://www.hackerrank.com/aburayhanalif)
-- **LeetCode:** [Profile](https://leetcode.com/aburayhanalif)
-- **Codeforces:** [Profile](https://codeforces.com/profile/aburayhanalif)
-
-### OPEN TO OPPORTUNITIES
-
-Python Backend Engineering · Django & FastAPI Development · AI Application Development · LLM Integration · Remote Opportunities · Freelance Projects
+- Python Backend Engineer
+- Django / FastAPI Developer
+- AI Application Developer
+- LLM Integration Projects
+- Remote & Freelance Opportunities
+- Open Source Collaboration
 
 ---
 
 <p align="center">
-  <b>BUILDING RELIABLE BACKENDS. ENGINEERING INTELLIGENT APPLICATIONS.</b>
-</p>
 
-<p align="center">
-  <i>Thanks for visiting my profile.</i>
+**⚡ BUILDING RELIABLE BACKENDS. CREATING INTELLIGENT APPLICATIONS. ⚡**
+
+*Thanks for visiting my profile! ⭐*
+
 </p>
