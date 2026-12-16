@@ -31,7 +31,7 @@ I combine backend engineering with modern AI technologies to develop intelligent
 - Database architecture and optimization.
 - Building maintainable software using clean architecture.
 
-**Location:** Bangladesh 🇧🇩
+
 
 ---
 
